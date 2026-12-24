@@ -75,5 +75,11 @@ The `--normal_mode` flag strips the Z-coordinate for optimization, assuming the 
    ```
 
 ## 🤝 Credits & Acknowledgements
-*   **3D Base Model:** [Porsche 911 GT3 RS by BlackSnow02](https://sketchfab.com/3d-models/porsche-911-gt3-rs-2023-black-c7c4581eaee646c29bd2287713437ca5) on Sketchfab.
+*   **3D Base Model:** [Porsche GT3 RS](https://sketchfab.com/3d-models/porsche-gt3-rs-e738eae819c34d19a31dd066c45e0f3d) by [BlackSnow02](https://sketchfab.com/BlackSnow02) on Sketchfab, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modified and optimized for this project.
+*   **Carbon Fiber Twill:** [Fabric004](https://ambientcg.com/view?id=Fabric004) by ambientCG (CC0).
+*   **Carbon Fiber Forged:** [Automotive Carbon Fibre: The 1K Carbon Collection](https://partmanpartmachine.gumroad.com/l/ffNXi) by Part Man. Part Machine.
+*   **Aluminum:** [Metal009](https://ambientcg.com/view?id=Metal009) by ambientCG (CC0).
+*   **Leather:** [leather_red_02](https://polyhaven.com/a/leather_red_02) by Poly Haven (CC0).
 *   **Media/HDRI References:** LR media on YouTube.
+
+The MIT license covers the source code of this project. Third-party assets remain under their respective licenses.
